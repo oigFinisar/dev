@@ -5,9 +5,9 @@ title: WaveShaper B-Series
 
 # Getting Started
 
-This page helps you to get started with your WaveShaper.
+[Connect via USB](#connect-via-usb) or [Connect via Ethernet](#connect-via-ethernet-lan).
 
-For more information, visit the [WaveShaper Page](https://www.coherent.com/networking/optical-instrumentation/waveshaper) on our website.
+Have a WaveShaper A-Series or S-Series? [See A-Series and S-Series setup](../waveshaper/).
 
 ## Requirements
 
@@ -26,7 +26,9 @@ To get started with your WaveShaper, you will need:
 
 # Connecting to the WaveShaper
 
-## Connect via USB (Recommended)
+## Connect via USB
+
+The B-Series uses USB networking (RNDIS).
 
 1. Connect WaveShaper to a PC via USB.
 2. Turn on WaveShaper.
@@ -77,3 +79,5 @@ If you would like to reassign the fixed IP address for the WaveShaper, continue 
 7. Go to the device webpage in the browser. The WaveShaper will now use the newly assigned fixed IP address.
    - mDNS: [http://{SERIAL_NUMBER}.local]()
    - Fixed IP: [http://{NEW_IP_ADDRESS}]()
+
+[Learn more about WaveShaper on the Coherent website](https://www.coherent.com/networking/optical-instrumentation/waveshaper).
